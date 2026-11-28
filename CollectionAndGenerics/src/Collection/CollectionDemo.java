@@ -1,0 +1,17 @@
+package Collection;
+import java.util.*;
+
+public class CollectionDemo {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+		Collection values=new ArrayList();
+		values.add(4);
+		values.add(6);
+		values.add(9);
+		
+		System.out.println(values);
+	}
+
+}
